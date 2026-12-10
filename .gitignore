@@ -1,0 +1,13 @@
+# Ignore local credentials and runtime logs
+**/config.php
+**/*.log
+
+# Ignore local verification clone folders
+track-a-clone/
+fresh-clone-test/
+
+# Ignore dependencies, uploads, and OS clutter
+/vendor/
+/uploads/
+.DS_Store
+Thumbs.db
