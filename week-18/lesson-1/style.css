@@ -1,0 +1,107 @@
+/* Week 18 Lesson 1 - Portable Obsidian Black & Gray Theme */
+
+:root {
+    --canvasBg: #0D0E10;
+    --panelBg: #181A1E;
+    --stripeBg: #22252B;
+    --borderGray: #2E323A;
+    --textPrimary: #E6E8EC;
+    --textMuted: #9AA0A8;
+    --accentSilver: #D4D8DF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background-color: var(--canvasBg);
+    color: var(--textPrimary);
+    line-height: 1.55;
+}
+
+.studioHeader {
+    background-color: var(--panelBg);
+    border-bottom: 1px solid var(--borderGray);
+    padding: 1.4rem 1.25rem;
+}
+
+.headerInner,
+.obsidianShell {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.brandMark {
+    margin: 0;
+    font-size: 1.45rem;
+}
+
+.brandTag {
+    margin: 0.35rem 0 0;
+    color: var(--textMuted);
+    font-size: 0.92rem;
+}
+
+.obsidianShell {
+    padding: 1.75rem 1.25rem 2.5rem;
+}
+
+.surfaceCard {
+    background-color: var(--panelBg);
+    border: 1px solid var(--borderGray);
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.metaBadge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    background-color: var(--stripeBg);
+    border: 1px solid var(--borderGray);
+    color: var(--textMuted);
+    font-size: 0.8rem;
+    margin-bottom: 0.75rem;
+}
+
+.catalogTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    font-size: 0.93rem;
+}
+
+.catalogTable th,
+.catalogTable td {
+    padding: 0.72rem 0.7rem;
+    text-align: left;
+    border-bottom: 1px solid var(--borderGray);
+}
+
+.catalogTable th {
+    background-color: var(--stripeBg);
+    color: var(--textMuted);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+}
+
+.statusPill {
+    display: inline-block;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    background-color: var(--stripeBg);
+    border: 1px solid var(--borderGray);
+    color: var(--accentSilver);
+    font-size: 0.8rem;
+}
+
+.studioFooter {
+    text-align: center;
+    padding: 1.2rem;
+    color: var(--textMuted);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--borderGray);
+}
