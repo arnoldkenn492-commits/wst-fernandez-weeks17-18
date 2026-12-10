@@ -1,0 +1,4 @@
+Obsidian Desk & Tech Studio - Week 17b Lesson 2 Lab Notes (Arnold Kenn Fernandez)
+- DevTools 5 panels verified on devtools-lab.php.
+- Unit tests cover standard, boundary (5 units), zero quantity, blank labels, type mismatches, and negative quantities.
+- Controlled HTTP 500 error proof writes to php-500.log (ignored by .gitignore).
