@@ -10,9 +10,14 @@ if (!file_exists($configPath)) {
 $appConfig = require $configPath;
 require_once __DIR__ . '/itemRepository.php';
 
-// Fetch all hardware records from the active database
+// Fetch categories and filtered hardware records using PDO prepared statements
 $repo = new itemRepository($appConfig);
-$itemList = $repo->listAll('All');
+$categories = $repo->listCategories();
+$selectedCategory = trim((string)($_GET['category'] ?? 'All'));
+if ($selectedCategory !== 'All' && !in_array($selectedCategory, $categories, true)) {
+    $selectedCategory = 'All';
+}
+$itemList = $repo->listAll($selectedCategory);
 
 // Helper for safe HTML output
 function esc(string $value): string {
@@ -41,6 +46,16 @@ function esc(string $value): string {
         <section class="surfaceCard">
             <span class="metaBadge">config.php Gitignored &middot; OOP itemRepository</span>
             <h2 class="sectionHeading">Hardware Catalog (<?= count($itemList) ?> items)</h2>
+
+            <!-- Category filter pills -->
+            <nav class="filterRow" aria-label="Category filter">
+                <a class="filterPill <?= $selectedCategory === 'All' ? 'isActive' : '' ?>" href="index.php">All</a>
+                <?php foreach ($categories as $catName): ?>
+                    <a class="filterPill <?= $selectedCategory === $catName ? 'isActive' : '' ?>" href="?category=<?= urlencode($catName) ?>">
+                        <?= esc($catName) ?>
+                    </a>
+                <?php endforeach; ?>
+            </nav>
 
             <table class="catalogTable">
                 <thead>
