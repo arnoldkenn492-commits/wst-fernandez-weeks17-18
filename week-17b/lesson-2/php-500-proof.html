@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PHP 500 Log Proof | Fernandez Week 17b Lesson 2</title>
+    <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+    <div class="obsidianShell">
+        <section class="surfaceCard">
+            <span class="metaBadge">Week 17b Lesson 2 | Controlled HTTP 500 &amp; Log Hygiene</span>
+            <h1 class="brandMark">Server Error Log Verification</h1>
+            <p class="brandTag">Visitor sees friendly 500 screen (display_errors=0); details are recorded locally in gitignored php-500.log.</p>
+            <pre class="codeBox">HTTP Status: 500 Internal Server Error (display_errors = 0)
+Local Log Entry (week-17b/lesson-2/php-500.log):
+[10-Dec-2026 01:04:23 Europe/Berlin] [ObsidianDesk500Proof] Controlled HTTP 500 error recorded for Arnold Kenn Fernandez (Week 17b Lesson 2).
+
+Git Ignore Verification:
+$ git check-ignore -v week-17b/lesson-2/php-500.log
+.gitignore:3:**/*.log	week-17b/lesson-2/php-500.log</pre>
+        </section>
+    </div>
+</body>
+</html>

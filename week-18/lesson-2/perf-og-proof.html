@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Performance &amp; Open Graph Proof | Fernandez Week 18 Lesson 2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="obsidianShell">
+        <section class="surfaceCard">
+            <span class="metaBadge">Week 18 Lesson 2 | Measured Metrics &amp; Open Graph Card Preview</span>
+            <h1 style="margin:0;">Performance &amp; SEO Verification</h1>
+            <p style="color:#9AA0A8;">Measured comparison between before-heavy.php and after-optimized.php for Obsidian Desk &amp; Tech Studio.</p>
+
+            <table class="catalogTable">
+                <thead>
+                    <tr><th>Metric</th><th>Before</th><th>After</th><th>Result</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Hero Image Size</td><td>663.8 KB (hero-heavy.png)</td><td>29.2 KB (hero-opt.jpg)</td><td>-95.6% smaller</td></tr>
+                    <tr><td>SQL Queries</td><td>9 queries (N+1 loop)</td><td>1 query (LEFT JOIN)</td><td>-88.9% queries</td></tr>
+                    <tr><td>JavaScript Load</td><td>Render-blocking</td><td>Deferred (defer)</td><td>Non-blocking</td></tr>
+                    <tr><td>Compression &amp; SEO</td><td>None</td><td>ob_gzhandler + .htaccess + OG + JSON-LD + robots.txt + sitemap.xml</td><td>Complete</td></tr>
+                </tbody>
+            </table>
+
+            <h2 style="margin-top:1.5rem;">Simulated Social Share Card (Open Graph)</h2>
+            <div style="max-width:480px;background:#0D0E10;border:1px solid #2E323A;border-radius:8px;overflow:hidden;">
+                <img src="images/hero-opt.jpg" width="480" height="288" style="display:block;width:100%;height:auto;" alt="Open Graph preview card">
+                <div style="padding:0.9rem;">
+                    <div style="font-size:0.75rem;color:#9AA0A8;text-transform:uppercase;">fernandez.wst.example</div>
+                    <div style="font-weight:700;margin:0.2rem 0;">Obsidian Desk &amp; Tech Studio | Minimalist Hardware Catalog</div>
+                    <div style="font-size:0.86rem;color:#9AA0A8;">Minimalist matte black and steel gray desk hardware curated by Arnold Kenn Fernandez.</div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

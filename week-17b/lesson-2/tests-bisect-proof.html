@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit Tests &amp; Git Bisect Proof | Fernandez Week 17b Lesson 2</title>
+    <link rel="stylesheet" href="lab.css">
+</head>
+<body>
+    <div class="obsidianShell">
+        <section class="surfaceCard">
+            <span class="metaBadge">Week 17b Lesson 2 | 8/8 Unit Tests + Real git bisect</span>
+            <h1 class="brandMark">Unit Tests &amp; Git Bisect Evidence</h1>
+            <p class="brandTag">Arnold Kenn Fernandez | hardwareQuoteCalculator::computeFinalTotal()</p>
+            <pre class="codeBox">$ git bisect start HEAD 2364f03
+$ git bisect run php week-17b/lesson-2/bisect-check.php
+5adcc1b8eef0cccc307fc6e4a302d5144baf5704 is the first 'bad' commit
+Author: Arnold Kenn Fernandez &lt;arnoldkenn492@gmail.com&gt;
+    refactor(week-17b): adjust bulk tier pricing calculation
+
+$ php week-17b/lesson-2/tests.php (after fix commit 85366ac)
+[PASS] Standard 2 units (no discount)
+[PASS] Boundary 5 units gets 10% discount
+[PASS] Zero quantity returns total 0.0 and ok=true
+[PASS] Empty label is rejected
+[PASS] Whitespace-only label is rejected
+[PASS] Null price is rejected
+[PASS] Array quantity is rejected
+[PASS] Negative quantity is rejected
+
+Summary: 8 passed, 0 failed.</pre>
+        </section>
+    </div>
+</body>
+</html>
