@@ -1,0 +1,101 @@
+/* Week 18 Lesson 2 - Performance & SEO Obsidian Theme */
+
+:root {
+    --canvasBg: #0D0E10;
+    --panelBg: #181A1E;
+    --stripeBg: #22252B;
+    --borderGray: #2E323A;
+    --textPrimary: #E6E8EC;
+    --textMuted: #9AA0A8;
+    --accentSilver: #D4D8DF;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background-color: var(--canvasBg);
+    color: var(--textPrimary);
+    line-height: 1.55;
+}
+
+.obsidianShell {
+    max-width: 960px;
+    margin: 1.5rem auto 2.5rem;
+    padding: 0 1.25rem;
+}
+
+.surfaceCard {
+    background-color: var(--panelBg);
+    border: 1px solid var(--borderGray);
+    border-radius: 10px;
+    padding: 1.6rem;
+}
+
+.metaBadge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    background-color: var(--stripeBg);
+    border: 1px solid var(--borderGray);
+    color: var(--accentSilver);
+    font-size: 0.8rem;
+    margin-bottom: 0.7rem;
+}
+
+.heroImg {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid var(--borderGray);
+    margin: 1rem 0 1.4rem;
+}
+
+.cardGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.cardGrid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid var(--borderGray);
+}
+
+.filterInput {
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    border: 1px solid var(--borderGray);
+    background-color: var(--canvasBg);
+    color: var(--textPrimary);
+    min-width: 240px;
+}
+
+.catalogTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 0.85rem;
+    font-size: 0.93rem;
+}
+
+.catalogTable th,
+.catalogTable td {
+    padding: 0.7rem;
+    text-align: left;
+    border-bottom: 1px solid var(--borderGray);
+}
+
+.catalogTable th {
+    background-color: var(--stripeBg);
+    color: var(--textMuted);
+    font-size: 0.82rem;
+    text-transform: uppercase;
+}
