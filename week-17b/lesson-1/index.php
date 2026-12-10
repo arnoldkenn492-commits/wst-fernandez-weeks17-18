@@ -26,7 +26,7 @@ function esc(string $value): string {
     <header class="studioHeader">
         <div class="headerInner">
             <h1 class="brandMark">Obsidian Desk &amp; Tech Studio</h1>
-            <p class="brandTag">Arnold Kenn Fernandez | Obsidian Hardware Directory</p>
+            <p class="brandTag">Arnold Kenn Fernandez | Live PDO Hardware Finder (Week 17b Lesson 1)</p>
         </div>
     </header>
 
@@ -37,7 +37,7 @@ function esc(string $value): string {
             <h2 style="margin:0;">Hardware Search (<?= count($itemList) ?> results)</h2>
 
             <form class="searchForm" method="get" action="index.php">
-                <input class="searchInput" type="text" name="q" value="<?= esc($search) ?>" placeholder="Search by model or finish...">
+                <input class="searchInput" type="text" name="q" value="<?= esc($search) ?>" placeholder="Search keyboards, hubs, lighting, or code...">
                 <button class="searchBtn" type="submit">Search</button>
             </form>
 
