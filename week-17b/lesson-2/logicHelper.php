@@ -21,7 +21,7 @@ class hardwareQuoteCalculator {
         $subtotal = $price * $qty;
         // 10% studio bulk discount applies at 5 or more units
         $discount = ($qty >= 5) ? ($subtotal * 0.10) : 0.0;
-        $final = round($subtotal + $discount, 2);
+        $final = round($subtotal - $discount, 2);
 
         return ['ok' => true, 'total' => $final, 'error' => null];
     }
