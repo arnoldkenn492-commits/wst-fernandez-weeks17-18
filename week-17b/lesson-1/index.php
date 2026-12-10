@@ -5,7 +5,9 @@ declare(strict_types=1);
 $appConfig = require __DIR__ . '/config.php';
 require_once __DIR__ . '/itemRepository.php';
 
-$search = trim((string)($_GET['q'] ?? ''));
+// Bound search input to 80 characters to guard query length
+$rawSearch = trim((string)($_GET['q'] ?? ''));
+$search = substr($rawSearch, 0, 80);
 $repo = new itemRepository($appConfig);
 $itemList = $repo->searchItems($search);
 
@@ -37,8 +39,11 @@ function esc(string $value): string {
             <h2 style="margin:0;">Hardware Search (<?= count($itemList) ?> results)</h2>
 
             <form class="searchForm" method="get" action="index.php">
-                <input class="searchInput" type="text" name="q" value="<?= esc($search) ?>" placeholder="Search keyboards, hubs, lighting, or code...">
+                <input class="searchInput" type="text" name="q" maxlength="80" value="<?= esc($search) ?>" placeholder="Search keyboards, hubs, lighting, or code...">
                 <button class="searchBtn" type="submit">Search</button>
+                <?php if ($search !== ''): ?>
+                    <a class="clearLink" href="index.php">Clear</a>
+                <?php endif; ?>
             </form>
 
             <table class="catalogTable">
