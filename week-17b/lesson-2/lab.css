@@ -1,0 +1,123 @@
+/* Week 17b Lesson 2 - Obsidian Black & Gray DevTools Lab Styles */
+
+:root {
+    --canvasBg: #0D0E10;
+    --panelBg: #181A1E;
+    --stripeBg: #22252B;
+    --borderGray: #2E323A;
+    --textPrimary: #E6E8EC;
+    --textMuted: #9AA0A8;
+    --accentSilver: #D4D8DF;
+    --accentInk: #0D0E10;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background-color: var(--canvasBg);
+    color: var(--textPrimary);
+    line-height: 1.55;
+}
+
+.obsidianShell {
+    max-width: 920px;
+    margin: 2rem auto;
+    padding: 0 1.25rem;
+}
+
+.surfaceCard {
+    background-color: var(--panelBg);
+    border: 1px solid var(--borderGray);
+    border-radius: 10px;
+    padding: 1.6rem;
+}
+
+.metaBadge {
+    display: inline-block;
+    padding: 0.25rem 0.65rem;
+    border-radius: 999px;
+    background-color: var(--stripeBg);
+    border: 1px solid var(--borderGray);
+    color: var(--textMuted);
+    font-size: 0.8rem;
+    margin-bottom: 0.7rem;
+}
+
+.brandMark {
+    margin: 0;
+    font-size: 1.45rem;
+}
+
+.brandTag {
+    margin: 0.35rem 0 1rem;
+    color: var(--textMuted);
+}
+
+/* Specificity demonstration rule (overridden by ID selector below) */
+.statusBanner {
+    padding: 0.85rem 1rem;
+    border-radius: 8px;
+    background-color: #2A2D33;
+    border: 1px dashed #6B7280;
+    color: #9AA0A8;
+    margin-bottom: 1rem;
+}
+
+#devtoolsPanel .statusBanner {
+    background-color: var(--stripeBg);
+    border: 1px solid var(--accentSilver);
+    color: var(--textPrimary);
+    font-weight: 600;
+}
+
+.actionRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-bottom: 1.25rem;
+}
+
+.studioBtn {
+    padding: 0.55rem 0.95rem;
+    border-radius: 6px;
+    border: 1px solid var(--accentSilver);
+    background-color: var(--accentSilver);
+    color: var(--accentInk);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.studioBtn.secondaryBtn {
+    background-color: var(--stripeBg);
+    color: var(--textPrimary);
+    border-color: var(--borderGray);
+}
+
+.subHeading {
+    font-size: 1rem;
+    margin: 1.2rem 0 0.5rem;
+    color: var(--accentSilver);
+}
+
+.codeBox {
+    background-color: var(--canvasBg);
+    border: 1px solid var(--borderGray);
+    border-radius: 8px;
+    padding: 1rem;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    font-size: 0.86rem;
+    color: var(--textPrimary);
+}
+
+.noteCard {
+    background-color: var(--stripeBg);
+    border-left: 3px solid var(--accentSilver);
+    padding: 0.85rem 1rem;
+    border-radius: 6px;
+    font-size: 0.92rem;
+}
